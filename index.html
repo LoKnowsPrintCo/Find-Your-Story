@@ -1,0 +1,1072 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Find Your Story — Lo Knows Print Co</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:ital,wght@0,400;0,700;1,400&family=Montserrat:wght@400;500;600;700&family=Caveat:wght@400;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #2a2f15;
+    --bg-card: #3c431d;
+    --bg-card-hover: #4a532a;
+    --accent-cream: #dfd5c7;
+    --accent-peach: #e4c8b4;
+    --accent-copper: #ce9c76;
+    --accent-warm: #7a7245;
+    --text-primary: #f4ede0;
+    --text-secondary: #c9bfa9;
+    --text-muted: #8a8268;
+    --rule: #4a532a;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    background: var(--bg);
+    color: var(--text-primary);
+    font-family: 'Montserrat', sans-serif;
+    line-height: 1.6;
+    font-size: 15px;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 880px;
+    margin: 0 auto;
+    padding: 60px 40px;
+  }
+
+  /* MASTHEAD */
+  .masthead {
+    text-align: center;
+    padding-bottom: 40px;
+    border-bottom: 1px solid var(--rule);
+    margin-bottom: 50px;
+  }
+
+  .kicker {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent-copper);
+    margin-bottom: 18px;
+    font-weight: 600;
+  }
+
+  .title {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-size: clamp(40px, 6vw, 64px);
+    line-height: 1.05;
+    letter-spacing: -0.01em;
+    color: var(--text-primary);
+    margin-bottom: 8px;
+  }
+
+  .title-accent {
+    color: var(--accent-peach);
+    font-style: italic;
+  }
+
+  .subtitle {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    color: var(--text-secondary);
+    font-weight: 400;
+    margin-top: 18px;
+    max-width: 560px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  /* THE SHIFT (banner) */
+  .shift-banner {
+    background: var(--accent-peach);
+    color: var(--bg);
+    padding: 22px 28px;
+    border-radius: 4px;
+    margin-bottom: 50px;
+    display: flex;
+    gap: 24px;
+    align-items: flex-start;
+  }
+
+  .shift-banner-label {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--bg);
+    flex-shrink: 0;
+    padding-top: 3px;
+  }
+
+  .shift-banner-text {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 15px;
+    line-height: 1.55;
+    color: var(--bg);
+  }
+
+  /* LETTER OPENING */
+  .letter {
+    margin-bottom: 60px;
+    padding: 40px 0;
+  }
+
+  .letter-salutation {
+    font-family: 'Caveat', cursive;
+    font-size: 36px;
+    color: var(--accent-peach);
+    margin-bottom: 24px;
+  }
+
+  .letter p {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 16px;
+    line-height: 1.7;
+    color: var(--text-primary);
+    margin-bottom: 20px;
+  }
+
+  .letter p em {
+    color: var(--accent-peach);
+    font-style: italic;
+  }
+
+  .letter .wish {
+    border-left: 3px solid var(--accent-copper);
+    padding-left: 20px;
+    margin-top: 32px;
+    margin-bottom: 32px;
+    font-style: italic;
+    color: var(--text-secondary);
+  }
+
+  .letter-signoff {
+    font-family: 'Caveat', cursive;
+    font-size: 28px;
+    color: var(--accent-peach);
+    margin-top: 36px;
+    line-height: 1.2;
+  }
+
+  .letter-signature {
+    font-family: 'Caveat', cursive;
+    font-size: 42px;
+    color: var(--accent-peach);
+    line-height: 1;
+  }
+
+  /* SECTION INTRO */
+  .section-intro {
+    text-align: center;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 12px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent-copper);
+    margin: 60px 0 30px;
+    font-weight: 600;
+  }
+
+  /* INTERVIEW SECTIONS */
+  .interview-section {
+    background: var(--bg-card);
+    border-radius: 6px;
+    padding: 36px 40px;
+    margin-bottom: 28px;
+    border: 1px solid var(--rule);
+    position: relative;
+  }
+
+  .section-number {
+    position: absolute;
+    top: 28px;
+    right: 32px;
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-size: 64px;
+    color: var(--accent-warm);
+    opacity: 0.25;
+    line-height: 1;
+  }
+
+  .section-kicker {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent-copper);
+    margin-bottom: 8px;
+    font-weight: 600;
+  }
+
+  .section-title {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-size: 26px;
+    line-height: 1.2;
+    color: var(--text-primary);
+    margin-bottom: 14px;
+    padding-right: 80px;
+  }
+
+  .section-frame {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 15px;
+    color: var(--text-secondary);
+    margin-bottom: 16px;
+    line-height: 1.55;
+  }
+
+  .brace-line {
+    background: rgba(206, 156, 118, 0.08);
+    border-left: 2px solid var(--accent-copper);
+    padding: 14px 18px;
+    margin-bottom: 24px;
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+    border-radius: 2px;
+  }
+
+  .subsection-header {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 16px;
+    color: var(--accent-peach);
+    margin-top: 24px;
+    margin-bottom: 10px;
+    letter-spacing: 0.01em;
+  }
+
+  .subsection-frame {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin-bottom: 14px;
+    line-height: 1.55;
+  }
+
+  .question-list {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+  }
+
+  .question-list li {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14.5px;
+    color: var(--text-primary);
+    padding: 12px 0 12px 24px;
+    line-height: 1.6;
+    border-bottom: 1px solid rgba(74, 83, 42, 0.5);
+    position: relative;
+  }
+
+  .question-list li:last-child { border-bottom: none; }
+
+  .question-list li::before {
+    content: "→";
+    color: var(--accent-copper);
+    position: absolute;
+    left: 0;
+    top: 12px;
+    font-weight: 600;
+  }
+
+  /* BRIDGE QUESTION */
+  .bridge-question {
+    background: rgba(228, 200, 180, 0.06);
+    border: 1px dashed var(--accent-peach);
+    padding: 20px 22px;
+    margin: 20px 0;
+    border-radius: 4px;
+  }
+
+  .bridge-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10.5px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent-peach);
+    margin-bottom: 8px;
+    font-weight: 700;
+  }
+
+  .bridge-frame {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    margin-bottom: 10px;
+    line-height: 1.5;
+  }
+
+  .bridge-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14.5px;
+    color: var(--text-primary);
+    line-height: 1.6;
+  }
+
+  /* HOW TO USE STEPS */
+  .how-block {
+    background: var(--bg-card);
+    border-radius: 6px;
+    padding: 36px 40px;
+    margin-bottom: 28px;
+    border: 1px solid var(--rule);
+  }
+
+  .how-thesis {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 17px;
+    color: var(--accent-peach);
+    line-height: 1.55;
+    margin-bottom: 18px;
+    padding-bottom: 18px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .how-perm {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    margin-bottom: 24px;
+  }
+
+  .step-grid {
+    display: grid;
+    grid-template-columns: 60px 1fr;
+    gap: 14px 20px;
+    align-items: start;
+    margin-bottom: 20px;
+  }
+
+  .step-num {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-size: 22px;
+    color: var(--accent-copper);
+    line-height: 1.2;
+  }
+
+  .step-text {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14.5px;
+    color: var(--text-primary);
+    line-height: 1.6;
+    padding-top: 2px;
+  }
+
+  .how-closer {
+    margin-top: 28px;
+    padding-top: 24px;
+    border-top: 1px solid var(--rule);
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 15.5px;
+    color: var(--accent-peach);
+    text-align: center;
+    line-height: 1.55;
+  }
+
+  /* EXPERTS */
+  .experts-intro {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 32px 40px;
+    margin-bottom: 28px;
+  }
+
+  .experts-intro p {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 14.5px;
+    color: var(--text-secondary);
+    margin-bottom: 14px;
+    line-height: 1.6;
+  }
+
+  .experts-intro p:last-child { margin-bottom: 0; }
+
+  .start-here {
+    background: rgba(228, 200, 180, 0.08);
+    border-left: 3px solid var(--accent-peach);
+    padding: 16px 20px;
+    border-radius: 2px;
+    margin-top: 8px;
+  }
+
+  .start-here strong {
+    color: var(--accent-peach);
+    font-style: normal;
+    font-weight: 700;
+  }
+
+  .expert-category {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 28px 32px;
+    margin-bottom: 20px;
+  }
+
+  .expert-category-name {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-size: 17px;
+    color: var(--accent-copper);
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--rule);
+  }
+
+  .expert-item {
+    padding: 14px 0;
+    border-bottom: 1px solid rgba(74, 83, 42, 0.4);
+  }
+
+  .expert-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .expert-item:first-of-type { padding-top: 0; }
+
+  .expert-name {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 600;
+    font-size: 14.5px;
+    color: var(--text-primary);
+    margin-bottom: 4px;
+  }
+
+  .expert-book {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 13px;
+    color: var(--text-muted);
+    margin-bottom: 8px;
+  }
+
+  .expert-desc {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  /* PROMPT TEMPLATE */
+  .prompt-block {
+    background: #1f2410;
+    border: 1px solid var(--accent-warm);
+    border-radius: 4px;
+    padding: 24px 26px;
+    margin: 18px 0;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 13px;
+    color: var(--text-primary);
+    line-height: 1.7;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+  }
+
+  .prompt-block .placeholder {
+    color: var(--accent-copper);
+    font-weight: 500;
+  }
+
+  .prompt-block .transcript-marker {
+    color: var(--accent-peach);
+    font-weight: 700;
+  }
+
+  .copy-btn {
+    background: var(--accent-copper);
+    color: var(--bg);
+    border: none;
+    padding: 8px 16px;
+    border-radius: 3px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    cursor: pointer;
+    margin-top: 12px;
+    transition: background 0.2s;
+  }
+
+  .copy-btn:hover { background: var(--accent-peach); }
+
+  .dial-block {
+    margin: 24px 0;
+  }
+
+  .dial-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: var(--accent-copper);
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .dial-frame {
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--text-muted);
+    margin-bottom: 12px;
+  }
+
+  .dial-options {
+    display: grid;
+    gap: 10px;
+  }
+
+  .dial-option {
+    background: rgba(74, 83, 42, 0.3);
+    border: 1px solid var(--rule);
+    padding: 14px 18px;
+    border-radius: 4px;
+  }
+
+  .dial-option strong {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 13px;
+    color: var(--accent-peach);
+    display: block;
+    margin-bottom: 4px;
+    letter-spacing: 0.02em;
+  }
+
+  .dial-option span {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 13.5px;
+    color: var(--text-secondary);
+    line-height: 1.55;
+  }
+
+  .safety-note {
+    background: rgba(206, 156, 118, 0.1);
+    border: 1px solid var(--accent-copper);
+    border-radius: 4px;
+    padding: 16px 20px;
+    margin: 20px 0;
+    font-family: 'Libre Baskerville', serif;
+    font-style: italic;
+    font-size: 13.5px;
+    color: var(--accent-copper);
+    line-height: 1.55;
+  }
+
+  .safety-note strong {
+    color: var(--accent-peach);
+    font-style: normal;
+    text-transform: uppercase;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+    font-size: 10.5px;
+    letter-spacing: 0.2em;
+    display: block;
+    margin-bottom: 6px;
+  }
+
+  .response-guide {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 32px 36px;
+    margin-top: 28px;
+  }
+
+  .response-guide p {
+    font-family: 'Libre Baskerville', serif;
+    font-size: 15px;
+    color: var(--text-primary);
+    line-height: 1.7;
+    margin-bottom: 16px;
+  }
+
+  .response-guide p:last-child { margin-bottom: 0; }
+
+  /* THROUGH LINE / FOOTER */
+  .through-line {
+    background: var(--bg-card);
+    border: 1px solid var(--rule);
+    border-radius: 6px;
+    padding: 40px 48px;
+    margin-top: 50px;
+    text-align: center;
+  }
+
+  .through-line-label {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.25em;
+    text-transform: uppercase;
+    color: var(--accent-copper);
+    font-weight: 600;
+    margin-bottom: 16px;
+  }
+
+  .through-line-text {
+    font-family: 'Libre Baskerville', serif;
+    font-weight: 700;
+    font-style: italic;
+    font-size: 22px;
+    line-height: 1.4;
+    color: var(--accent-peach);
+    margin-bottom: 8px;
+  }
+
+  .colophon {
+    text-align: center;
+    padding: 30px 20px;
+    color: var(--text-muted);
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.2em;
+    text-transform: uppercase;
+    margin-top: 40px;
+  }
+
+  /* MOBILE */
+  @media (max-width: 640px) {
+    .container { padding: 40px 20px; }
+    .interview-section, .how-block, .expert-category, .experts-intro, .response-guide, .through-line {
+      padding: 28px 22px;
+    }
+    .section-number { font-size: 48px; top: 22px; right: 22px; }
+    .section-title { font-size: 22px; padding-right: 60px; }
+    .step-grid { grid-template-columns: 44px 1fr; gap: 10px 14px; }
+    .step-num { font-size: 19px; }
+    .shift-banner { flex-direction: column; gap: 10px; }
+  }
+</style>
+</head>
+<body>
+<div class="container">
+
+  <!-- MASTHEAD -->
+  <header class="masthead">
+    <div class="kicker">LO KNOWS PRINT CO · A GUIDED SELF-INTERVIEW</div>
+    <h1 class="title">FIND YOUR <span class="title-accent">STORY</span></h1>
+    <p class="subtitle">The questions that help you say exactly what the AI needs to hear, so you finally get the breakthrough, not a generic response or AI slop.</p>
+  </header>
+
+  <!-- THE SHIFT BANNER -->
+  <div class="shift-banner">
+    <div class="shift-banner-label">THE SHIFT</div>
+    <div class="shift-banner-text">Most people use AI like a search engine, asking small questions and getting small answers. This document teaches you to use it like a sounding board, the kind that finally reflects you back to yourself.</div>
+  </div>
+
+  <!-- LETTER -->
+  <section class="letter">
+    <div class="letter-salutation">Dear Reader,</div>
+
+    <p>Are you ready for a real breakthrough with AI? Not a generic response, not AI slop, not another shallow output that leaves you exactly where you started.</p>
+
+    <p>These questions will get you there <em>(comfortably, when you're ready)</em> by helping you say exactly what the AI needs to hear. So you stop wasting your time on the wrong inputs and start getting the kind of response you actually came for.</p>
+
+    <p>You have a story, and it's a good one too. You've been living it your whole life. But when you sit down to tell it, to a friend, a therapist, your computer, or an AI, something gets lost in translation. Your mind goes blank. You ramble. You start in the wrong place, or your fingers and hands slow you down. You leave out the parts that actually matter.</p>
+
+    <p>I built these questions from the inside out. I have an M.S. in counseling and decades of experience asking myself these exact questions. I spent years researching other people so I didn't have to fully analyze myself, avoiding my own inevitable ADHD diagnosis, reading every book and studying every framework, and still not fully believing my own wiring story (no matter who tried to tell me) until I sat down, answered these questions, and handed the transcript to AI.</p>
+
+    <p>The breakthrough didn't come from the AI being smart. It came from finally knowing what to say, and having a sounding board that could reflect back point by point, thoroughly, without judgment. And I was finally ready to listen, because this step is HALF the battle. Maybe buying this was step one for you, and step two is still to come, when you're actually ready to see yourself clearly.</p>
+
+    <div class="wish">My hope for you is this: that you give this exercise a real shot, enough to learn something you didn't already know about yourself. Because once you do, I promise you will not want to stop.</div>
+
+    <div class="letter-signoff">I'm rooting for you,</div>
+    <div class="letter-signature">Lo</div>
+  </section>
+
+  <!-- HOW TO USE -->
+  <div class="section-intro">THE METHOD · HOW TO USE THIS</div>
+
+  <div class="how-block">
+    <div class="how-thesis">The AI is only as good as what you give it. Generic input gets generic output. But when you tell the truth, the specific, uncomfortable, never-quite-said-out-loud truth, something different happens.</div>
+    <div class="how-perm">If you're new to using AI, know this: messy inputs are 100% acceptable. A messy verbal input is better than a clean typed input any day of the week.</div>
+
+    <div class="step-grid">
+      <div class="step-num">01</div>
+      <div class="step-text">Work through each section by voice memo. Just talk, don't edit, don't organize. Be descriptive. Elaborate whenever possible. No one is listening, so there's no judgment and no rush. One section at a time is enough.</div>
+
+      <div class="step-num">02</div>
+      <div class="step-text">On iPhone, copy your transcript from Voice Memos in two taps. On Android, use a transcription tool like Otter.ai, or my personal favorite, Wispr Flow.</div>
+
+      <div class="step-num">03</div>
+      <div class="step-text">Open Claude, ChatGPT, or your preferred AI. Paste the prompt template from the last page, followed by your transcript.</div>
+
+      <div class="step-num">04</div>
+      <div class="step-text">Read the response, or listen to it read aloud. Let it land. Read it again.</div>
+    </div>
+
+    <div class="how-closer">You don't have to answer every single question. Answer the ones that make your chest tight. Those are the right ones.</div>
+  </div>
+
+  <!-- SECTION ZERO -->
+  <div class="section-intro">SEVEN SECTIONS · ONE STORY ARC</div>
+
+  <div class="interview-section">
+    <div class="section-number">00</div>
+    <div class="section-kicker">THE FOUNDATION</div>
+    <h2 class="section-title">Section Zero: The Basics</h2>
+    <div class="section-frame">Before you tell the story, the AI needs to know the world you came from and the world you're in now. Don't skip this. The questions feel demographic. They're actually scaffolding. Without them, the AI is interpreting your story in a vacuum.</div>
+    <div class="section-frame">This section has two parts. Then and Now. We'll come back to the present in detail later. For now, just give the facts.</div>
+
+    <div class="subsection-header">Part One: Then</div>
+    <div class="subsection-frame">The world you were handed. Answer these in the past tense.</div>
+    <ul class="question-list">
+      <li>What is your name and age, and where (and roughly when) did you grow up? Decade matters more than you think.</li>
+      <li>Who raised you, and what did that household look like? Who was present, who was absent, what was the structure?</li>
+      <li>What was your cultural, religious, or community background growing up, and how much did it shape the rules you lived inside?</li>
+      <li>What was your geographic and economic context as a child? Rural, urban, suburban, working class, middle class, immigrant family, multigenerational household.</li>
+      <li>Did you have siblings? Where did you fall in the order, and what did that mean inside the family dynamic?</li>
+      <li>What is one word your family would have used to describe you as a child, and one word you would have used to describe yourself?</li>
+    </ul>
+
+    <div class="bridge-question">
+      <div class="bridge-label">A BRIDGE QUESTION</div>
+      <div class="bridge-frame">Some questions don't fit cleanly in past or present. This is one of them. Answer it from wherever you are.</div>
+      <div class="bridge-text">Have you ever been diagnosed with anything, mental health, neurological, learning, or physical/medical, formally or informally? Include suspicions, self-diagnoses, and things you've wondered about but never pursued. All of it is relevant.</div>
+    </div>
+
+    <div class="subsection-header">Part Two: Now</div>
+    <div class="subsection-frame">Where you actually live, right now. Keep these factual. The feelings come later.</div>
+    <ul class="question-list">
+      <li>Where do you live currently, and who lives there with you?</li>
+      <li>What does your current cultural, religious, or community context look like? Same as your upbringing, different, somewhere in between?</li>
+      <li>What do you do with your time? Work, caretaking, in transition, building something, all of the above.</li>
+      <li>What are the hobbies, interests, or obsessions that have your attention right now?</li>
+    </ul>
+  </div>
+
+  <!-- SECTION ONE -->
+  <div class="interview-section">
+    <div class="section-number">01</div>
+    <div class="section-kicker">THE EXCAVATION BEGINS</div>
+    <h2 class="section-title">Section One: The Inherited Self</h2>
+    <div class="section-frame">Who you were handed before you had a choice.</div>
+    <ul class="question-list">
+      <li>What was the emotional atmosphere of your home growing up? Not the facts, the feeling of it.</li>
+      <li>What was the unspoken rule about how you were supposed to be? What did "good" look like in your family?</li>
+      <li>Where did your body fit or not fit in your environment? Sensory comfort, physical expression, how you were supposed to look or dress or sit still.</li>
+      <li>What were the adults in your home carrying that nobody talked about, and how did you learn to work around it?</li>
+      <li>What were the values of your community, your geography, your culture, and where did you fit or not fit inside them?</li>
+      <li>What is your hardest memory from childhood? What did you do with it?</li>
+    </ul>
+  </div>
+
+  <!-- SECTION TWO -->
+  <div class="interview-section">
+    <div class="section-number">02</div>
+    <div class="section-kicker">THE SHIFT INTO HARD MATERIAL</div>
+    <h2 class="section-title">Section Two: The Performed Self</h2>
+    <div class="section-frame">Who you became in order to survive it.</div>
+    <div class="brace-line">This is where it starts to get real. Slow down if you need to. You can answer one of these and come back to the rest tomorrow.</div>
+    <ul class="question-list">
+      <li>What parts of yourself did you learn to hide, and when did you first learn to hide them?</li>
+      <li>Who did you perform for strangers? For family? For school?</li>
+      <li>Whose personality did you borrow when you didn't know who you were?</li>
+      <li>What was the cost of performing that version of yourself?</li>
+      <li>Where did the real you go?</li>
+    </ul>
+  </div>
+
+  <!-- SECTION THREE -->
+  <div class="interview-section">
+    <div class="section-number">03</div>
+    <div class="section-kicker">RELIEF AND DEEPER WORK</div>
+    <h2 class="section-title">Section Three: The First Cracks of Light</h2>
+    <div class="section-frame">Where the real one started coming back.</div>
+    <ul class="question-list">
+      <li>What was the first place you remember feeling like yourself, without performing?</li>
+      <li>Who were the people, chosen family, friends, teachers, mentors, who saw you more clearly than your own home did?</li>
+      <li>What activity, skill, or obsession gave you a container for the real you?</li>
+      <li>What did it cost you to be that version of yourself, if anything? Where did you have to hide it, defend it, or give it up?</li>
+      <li>What is your happiest memory from childhood or adolescence, the one where you felt most yourself?</li>
+      <li>What moment, however small, first showed you that your real self was survivable out in the world?</li>
+    </ul>
+  </div>
+
+  <!-- SECTION FOUR -->
+  <div class="interview-section">
+    <div class="section-number">04</div>
+    <div class="section-kicker">THE DIVERGENCE</div>
+    <h2 class="section-title">Section Four: The Tested Self</h2>
+    <div class="section-frame">The divergence, where your story started becoming yours.</div>
+    <div class="brace-line">This section asks you to go back to things you may not have touched in years. The surfacing is the work. Take your time. There's no prize for finishing fast.</div>
+    <ul class="question-list">
+      <li>What happened between roughly 14 and 21 that forced you off the inherited path?</li>
+      <li>What did you do with feelings you weren't allowed to have?</li>
+      <li>What did you choose, in friendships, environments, directions, that your family wouldn't have chosen for you?</li>
+      <li>What did you do in this period that nobody expected of you, good or bad?</li>
+      <li>What is the hardest memory from this period, the one you've maybe never fully said out loud?</li>
+      <li>What were you becoming, even if you couldn't name it yet?</li>
+    </ul>
+  </div>
+
+  <!-- SECTION FIVE -->
+  <div class="interview-section">
+    <div class="section-number">05</div>
+    <div class="section-kicker">THE PATTERNS</div>
+    <h2 class="section-title">Section Five: The Patterns You Carried Forward</h2>
+    <div class="section-frame">What got built in you, useful and costly both.</div>
+    <div class="brace-line">These questions are about being seen, by yourself. That's its own kind of work. If something here makes you wince, you're probably looking at it correctly. Keep going when you're ready.</div>
+    <ul class="question-list">
+      <li>What coping strategies did you develop that served you then but cost you later?</li>
+      <li>What do you keep recreating, in work, relationships, or roles, without meaning to?</li>
+      <li>Where do you over-function? Where do you disappear?</li>
+      <li>What criticism lands like an emergency, even when it shouldn't?</li>
+      <li>What have you been called, too much, too sensitive, too intense, too scattered, that was actually just you, uncontained?</li>
+      <li>What has brought you the most joy, consistently, across your whole life?</li>
+      <li>What has caused you the most pain, consistently, across your whole life?</li>
+    </ul>
+  </div>
+
+  <!-- SECTION SIX -->
+  <div class="interview-section">
+    <div class="section-number">06</div>
+    <div class="section-kicker">LANDING IN THE PRESENT</div>
+    <h2 class="section-title">Section Six: Right Now</h2>
+    <div class="section-frame">Where you actually are, today. Not what you've been through. What you're standing in.</div>
+    <div class="section-frame">The point of this section isn't more excavation. The point is to tell the AI where to meet you. The clearer you are here, the more useful the response will be.</div>
+
+    <div class="subsection-header">The internal weather</div>
+    <ul class="question-list">
+      <li>What is the internal weather of your life right now? Not the circumstances. The feeling underneath them.</li>
+      <li>What have you outgrown that you haven't fully left yet?</li>
+    </ul>
+
+    <div class="subsection-header">The active edge</div>
+    <ul class="question-list">
+      <li>What are you building, even imperfectly, that feels like it might finally be yours?</li>
+      <li>What structures have you been relying on to regulate yourself, and which of them are working, which are gone, and which are quietly failing?</li>
+      <li>What are you currently choosing that the version of you from five years ago wouldn't have chosen?</li>
+    </ul>
+
+    <div class="subsection-header">The ask</div>
+    <ul class="question-list">
+      <li>What is the question you most need answered right now, the one you haven't been able to land alone?</li>
+    </ul>
+  </div>
+
+  <!-- EXPERTS -->
+  <div class="section-intro">CHOOSE YOUR LENS · SEVENTEEN EXPERTS</div>
+
+  <div class="experts-intro">
+    <p>Choose the lens that fits the question you've been circling. You don't need to know their full body of work. You just need to recognize the one whose name makes you think: that person gets it. Start there.</p>
+    <p>You'll plug their name into the prompt template on the next page.</p>
+    <div class="start-here">
+      <p style="margin: 0;">If you're new to this kind of work and the list feels like a lot, start with <strong>Brené Brown</strong>. Her framework reads almost any transcript accurately on the first pass, because she's looking at the shame underneath the patterns. Once you've done that pass, come back and pick the lens that matches the question you're actually still circling.</p>
+    </div>
+  </div>
+
+  <div class="expert-category">
+    <div class="expert-category-name">ADHD + Neurodivergence</div>
+    <div class="expert-item">
+      <div class="expert-name">Dr. Edward Hallowell</div>
+      <div class="expert-book">ADHD 2.0</div>
+      <div class="expert-desc">If you want someone who treats ADHD like a feature you can finally learn to operate, not a flaw to be medicated into submission.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Dr. Russell Barkley</div>
+      <div class="expert-book">Taking Charge of Adult ADHD</div>
+      <div class="expert-desc">If you want the clinical version, the part of the brain involved, the executive function research, the actual neuroscience underneath the chaos.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Dr. Devon Price</div>
+      <div class="expert-book">Unmasking Autism</div>
+      <div class="expert-desc">If you've spent your whole life performing a version of yourself that other people can tolerate, and you're starting to suspect that performance has a name.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Tracy Otsuka</div>
+      <div class="expert-book">ADHD for Smart Ass Women</div>
+      <div class="expert-desc">If you've been compensating so hard for so long that no one (including you) ever questioned whether your brain was actually working the way it was supposed to.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Jenara Nerenberg</div>
+      <div class="expert-book">Divergent Mind</div>
+      <div class="expert-desc">If sensory overwhelm, emotional intensity, and a permanent low hum of being too much have shaped your entire life and nobody ever told you these things were connected.</div>
+    </div>
+  </div>
+
+  <div class="expert-category">
+    <div class="expert-category-name">Trauma + Nervous System</div>
+    <div class="expert-item">
+      <div class="expert-name">Dr. Gabor Maté</div>
+      <div class="expert-book">The Myth of Normal</div>
+      <div class="expert-desc">If your body has been telling you something your whole life and you've been overriding it with productivity, performance, and the next thing on the list.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Dr. Bessel van der Kolk</div>
+      <div class="expert-book">The Body Keeps the Score</div>
+      <div class="expert-desc">If you've been through something your mind has moved on from but your body absolutely has not.</div>
+    </div>
+  </div>
+
+  <div class="expert-category">
+    <div class="expert-category-name">Shame, Vulnerability + Belonging</div>
+    <div class="expert-item">
+      <div class="expert-name">Brené Brown</div>
+      <div class="expert-book">The Gifts of Imperfection</div>
+      <div class="expert-desc">If shame has been the silent architect of most of your decisions and you didn't know that was a thing you could name out loud.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Tara Brach</div>
+      <div class="expert-book">Radical Acceptance</div>
+      <div class="expert-desc">If you've spent your life feeling slightly wrong in a way you can't quite point to and you're tired of trying to fix it from the outside.</div>
+    </div>
+  </div>
+
+  <div class="expert-category">
+    <div class="expert-category-name">Identity + Becoming</div>
+    <div class="expert-item">
+      <div class="expert-name">Viktor Frankl</div>
+      <div class="expert-book">Man's Search for Meaning</div>
+      <div class="expert-desc">If you've been through something hard and you're not asking why it happened anymore, you're asking what it was for.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Dr. Edith Eger</div>
+      <div class="expert-book">The Choice</div>
+      <div class="expert-desc">If you're trying to understand the difference between surviving your life and actually living it.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Glennon Doyle</div>
+      <div class="expert-book">Untamed</div>
+      <div class="expert-desc">If you've been performing the version of yourself that everyone around you needed and you're done, you just don't know what comes next.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Martha Beck</div>
+      <div class="expert-book">The Way of Integrity</div>
+      <div class="expert-desc">If you've built a whole life on what you were supposed to want and you're finally ready to find out what's actually yours.</div>
+    </div>
+  </div>
+
+  <div class="expert-category">
+    <div class="expert-category-name">Relationships + Attachment</div>
+    <div class="expert-item">
+      <div class="expert-name">Dr. Sue Johnson</div>
+      <div class="expert-book">Hold Me Tight</div>
+      <div class="expert-desc">If the person who loves you most is also the person most likely to send your nervous system into freefall and you can't figure out why.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Harriet Lerner</div>
+      <div class="expert-book">The Dance of Anger</div>
+      <div class="expert-desc">If you keep having the same fight in different clothes and you've started to suspect the fight isn't actually about what you think it's about.</div>
+    </div>
+  </div>
+
+  <div class="expert-category">
+    <div class="expert-category-name">Personality Frameworks</div>
+    <div class="expert-item">
+      <div class="expert-name">Riso + Hudson</div>
+      <div class="expert-book">The Wisdom of the Enneagram</div>
+      <div class="expert-desc">If you want to understand your core wound, your growth direction, and the exact way you fall apart under stress.</div>
+    </div>
+    <div class="expert-item">
+      <div class="expert-name">Jenna Zoe</div>
+      <div class="expert-book">Human Design</div>
+      <div class="expert-desc">If you've always felt like you operate on a different frequency than the people around you and you want a system that explains why, without making it weird.</div>
+    </div>
+  </div>
+
+  <!-- PROMPT TEMPLATE -->
+  <div class="section-intro">THE PROMPT · COPY, FILL, SEND</div>
+
+  <div class="interview-section">
+    <div class="section-kicker">THE INSTRUCTIONS</div>
+    <h2 class="section-title">The Prompt Template</h2>
+    <div class="section-frame">Copy this. Paste your transcript beneath it. Send.</div>
+    <div class="section-frame">This is the exact language that tells the AI what to do with everything you've shared. Don't skip it, don't summarize it. Copy it word for word, then fill in the bracketed pieces with what fits you today.</div>
+
+    <div class="subsection-header">The Core Prompt</div>
+    <div class="prompt-block" id="corePrompt">I am going to share my life story with you. I want you to act as <span class="placeholder">[EXPERT NAME]</span>, author of <span class="placeholder">[BOOK TITLE]</span>. Using their framework and body of work, help me understand my personal history, patterns, and behaviors through their lens.
+
+Before you analyze, ask me 3 to 5 follow-up questions that will help you read my transcript more accurately. Wait for my answers before continuing.
+
+Then, give me a point-by-point analysis. Be specific to my story, not general. I want my tone preference to be <span class="placeholder">[STEADY / UNFILTERED]</span> and my confrontation level to be <span class="placeholder">[STAY WITH WHAT I SAID / NOTICE WHAT I CIRCLED / NAME WHAT I AVOIDED]</span>.
+
+<span class="transcript-marker">[PASTE YOUR TRANSCRIPT HERE]</span></div>
+    <button class="copy-btn" onclick="copyPrompt('corePrompt', this)">COPY PROMPT</button>
+
+    <div class="dial-block">
+      <div class="dial-label">SETTING YOUR TONE</div>
+      <div class="dial-frame">Pick one. You can run this again later with the other.</div>
+      <div class="dial-options">
+        <div class="dial-option"><strong>Steady</strong><span>The AI lands hard truths but gives you time to absorb each one, names what's happening with care.</span></div>
+        <div class="dial-option"><strong>Unfiltered</strong><span>The AI says what it sees with no cushioning, treats this like a real conversation between equals.</span></div>
+      </div>
+    </div>
+
+    <div class="dial-block">
+      <div class="dial-label">SETTING YOUR CONFRONTATION LEVEL</div>
+      <div class="dial-frame">Pick one. This dial controls what the AI looks at, not how it speaks.</div>
+      <div class="dial-options">
+        <div class="dial-option"><strong>Stay with what I said</strong><span>The AI works only with what's in the transcript.</span></div>
+        <div class="dial-option"><strong>Notice what I circled</strong><span>The AI gently flags topics that came up but weren't fully explored.</span></div>
+        <div class="dial-option"><strong>Name what I avoided</strong><span>The AI explicitly calls out what wasn't said, hedged, or skipped, and treats those gaps as data.</span></div>
+      </div>
+    </div>
+
+    <div class="safety-note">
+      <strong>HEADS UP</strong>
+      If you pick Unfiltered and Name What I Avoided on the same pass, the response will hit hard. Make sure you have time and space to process it.
+    </div>
+
+    <div class="subsection-header">Optional: The Growth Arc Add-On</div>
+    <div class="subsection-frame">Use this after your first response, once you've processed the initial breakthrough.</div>
+    <div class="prompt-block" id="growthPrompt">After analyzing my story, also map my natural growth path using the <span class="placeholder">[ENNEAGRAM / HUMAN DESIGN / KOLBE / DISC / OTHER]</span> framework. Based on everything I've shared, where does someone with my specific wiring naturally evolve over the next <span class="placeholder">[5 / 10 / 15]</span> years if they actually do the work?</div>
+    <button class="copy-btn" onclick="copyPrompt('growthPrompt', this)">COPY ADD-ON</button>
+  </div>
+
+  <!-- WHAT TO DO WITH THE RESPONSE -->
+  <div class="response-guide">
+    <div class="section-kicker" style="margin-bottom: 16px;">AFTER THE PROMPT</div>
+    <h2 class="section-title" style="padding-right: 0; margin-bottom: 24px;">What to do with the response</h2>
+    <p>Read the whole thing through before you react <em>(I know, easier said than done)</em>.</p>
+    <p>Then read it again, and pay attention to the lines you want to argue with. Those are almost always the truest ones.</p>
+    <p>If the response feels generic, your transcript probably was too. Not a flaw, just information. Go back, pick a question you skimmed past, record a longer voice memo on just that one, and run the prompt again. The AI is mirroring you. The depth is on your side of the table.</p>
+    <p>If it feels like too much, close it. Come back when you're ready. This is not a one-sitting kind of project.</p>
+    <p>When you want the next layer, try a different expert with the same transcript. Different lens, different breakthrough, same story underneath. You're not done after the first pass. You're just getting started.</p>
+  </div>
+
+  <!-- THROUGH LINE -->
+  <div class="through-line">
+    <div class="through-line-label">THE THROUGH LINE</div>
+    <div class="through-line-text">You've been carrying this story your whole life. It already knows where to go.</div>
+  </div>
+
+  <div class="colophon">FIND YOUR STORY · LO KNOWS PRINT CO · DRAFT V2</div>
+
+</div>
+
+<script>
+function copyPrompt(id, btn) {
+  const text = document.getElementById(id).innerText;
+  navigator.clipboard.writeText(text).then(() => {
+    const original = btn.textContent;
+    btn.textContent = 'COPIED ✓';
+    setTimeout(() => { btn.textContent = original; }, 1800);
+  });
+}
+</script>
+</body>
+</html>
